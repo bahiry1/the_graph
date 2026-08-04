@@ -168,4 +168,3 @@ solution than a large rushed one — prioritise the model, the matching, and the
 The UI should be a thin slice of that time, not the bulk of it. If you run out of time, note
 what you'd have done next; that counts for more than a rushed extra feature.
 - Submit a repo (zip or a private git link) with run instructions.
-
