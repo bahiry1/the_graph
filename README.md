@@ -125,6 +125,12 @@ Any tech is fine: Streamlit, Flask, a static HTML page, a notebook that renders 
 completely fine and we won't look at your CSS. We only care that the graph is visible. If
 frontend isn't your world, lean on a coding agent here; that's expected, not cheating.
 
+UI Video
+
+https://github.com/user-attachments/assets/fd6f6da4-6240-4350-adcc-58e5cfe55ed7
+
+
+
 ### 5. `DECISIONS.md` *(optional)*
 
 Anything else worth recording — matching/merge choices, conflicts you found, trade-offs, known
