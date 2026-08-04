@@ -40,8 +40,8 @@ streamlit run app/ui.py
   `nodes`] → `edges`), writing to Postgres. See `entity_graph/README.md`.
 - `app/ui.py` — the Streamlit lookup UI (person/device search, source records, graph
   neighborhood), reading from that same Postgres warehouse.
-- `DATA_MODEL.md` — the entity/relationship model, the data flow, and the answers to
-  the 4 questions.
+- `DATA_MODEL.md` — the entity/relationship model and the data flow.
+- `ANSWERS.md` — the answers to the 4 questions (query + real output for each).
 - `DECISIONS.md` — judgment calls, conflicts found, and known gaps.
 - `GRAPH.md` — diagram of the conceptual node/edge types.
 

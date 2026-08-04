@@ -55,7 +55,7 @@ whoever owns offboarding, just not through the same query as Kevin's case.
 **The two iPads (`fleet_only` in Q4) likely reflect a platform limitation, not a
 monitoring gap** — SentryEDR agents plausibly don't run on iPadOS at all, so "coverage
 gap" may overstate the actionability of that finding compared to the Linux build box
-and the two EDR-only laptops. I flagged this in `DATA_MODEL.md` rather than filtering
+and the two EDR-only laptops. I flagged this in `ANSWERS.md` rather than filtering
 it out, since I can't confirm the platform-support claim from the data alone.
 
 ## Known gaps / what I'd do with more time
