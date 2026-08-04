@@ -1,0 +1,22 @@
+[
+  {
+    "id": "idp-grp-eng",
+    "name": "Engineering",
+    "description": "Engineering org"
+  },
+  {
+    "id": "idp-grp-lead",
+    "name": "Leadership",
+    "description": "Leadership team"
+  },
+  {
+    "id": "idp-grp-it",
+    "name": "IT",
+    "description": "IT department"
+  },
+  {
+    "id": "idp-grp-sales",
+    "name": "Sales",
+    "description": "Sales team"
+  }
+]

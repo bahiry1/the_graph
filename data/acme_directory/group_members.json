@@ -1,0 +1,38 @@
+[
+  {
+    "groupId": "idp-grp-eng",
+    "userId": "idp-usr-alice"
+  },
+  {
+    "groupId": "idp-grp-eng",
+    "userId": "idp-usr-ben"
+  },
+  {
+    "groupId": "idp-grp-eng",
+    "userId": "idp-usr-grace"
+  },
+  {
+    "groupId": "idp-grp-eng",
+    "userId": "idp-usr-ivy"
+  },
+  {
+    "groupId": "idp-grp-lead",
+    "userId": "idp-usr-grace"
+  },
+  {
+    "groupId": "idp-grp-lead",
+    "userId": "idp-usr-frank"
+  },
+  {
+    "groupId": "idp-grp-it",
+    "userId": "idp-usr-dana"
+  },
+  {
+    "groupId": "idp-grp-it",
+    "userId": "idp-usr-sam"
+  },
+  {
+    "groupId": "idp-grp-sales",
+    "userId": "idp-usr-nora"
+  }
+]

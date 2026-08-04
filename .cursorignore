@@ -1,0 +1,25 @@
+# Secrets and local config
+.env
+constraints.txt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Airflow local artifacts
+logs/
+airflow.db
+
+# Terraform
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.backup
+
+# macOS
+.DS_Store

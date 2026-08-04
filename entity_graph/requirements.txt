@@ -1,0 +1,4 @@
+# psycopg2-binary isn't listed here explicitly — it's already a hard dependency
+# of apache-airflow-providers-postgres (psycopg2-binary>=2.9.4), so pinning it
+# again here would just be a duplicate of the same install.
+apache-airflow-providers-postgres==5.13.1

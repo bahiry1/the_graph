@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+
+# Generated warehouse (rebuilt by `python -m src.pipeline`)
+warehouse.duckdb
+
+# Environment
+.env
+*.env.local
+
+# Airflow local artifacts
+logs/
+airflow.db
+constraints.txt
+
+# Terraform
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.backup
+terraform/override.tf
+terraform/override.tf.json
+terraform/*_override.tf
+terraform/*_override.tf.json
+terraform/.terraform.vars
+terraform/terraform.tfvars
+# Keep .terraform.lock.hcl — pinned provider versions must be committed
+!terraform/.terraform.lock.hcl
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo

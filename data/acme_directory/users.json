@@ -1,0 +1,852 @@
+[
+  {
+    "id": "idp-usr-frank",
+    "login": "frank.owens@acme.com",
+    "profile": {
+      "firstName": "Frank",
+      "lastName": "Owens",
+      "email": "frank.owens@acme.com",
+      "department": "Executive",
+      "title": "CEO",
+      "employeeId": "E1000",
+      "managerId": null
+    },
+    "status": "ACTIVE",
+    "mfaEnrolled": true,
+    "lastLogin": "2026-06-30T08:30:00Z",
+    "createdAt": "2023-01-15T00:00:00Z"
+  },
+  {
+    "id": "idp-usr-grace",
+    "login": "grace.kim@acme.com",
+    "profile": {
+      "firstName": "Grace",
+      "lastName": "Kim",
+      "email": "grace.kim@acme.com",
+      "department": "Engineering",
+      "title": "VP Engineering",
+      "employeeId": "E1001",
+      "managerId": "idp-usr-frank"
+    },
+    "status": "ACTIVE",
+    "mfaEnrolled": true,
+    "lastLogin": "2026-06-30T08:30:00Z",
+    "createdAt": "2023-01-15T00:00:00Z"
+  },
+  {
+    "id": "idp-usr-grace-admin",
+    "login": "grace.kim+admin@acme.com",
+    "profile": {
+      "firstName": "Grace",
+      "lastName": "Kim",
+      "email": "grace.kim+admin@acme.com",
+      "department": "Engineering",
+      "title": "VP Engineering",
+      "employeeId": "E1001",
+      "managerId": "idp-usr-frank"
+    },
+    "status": "ACTIVE",
+    "mfaEnrolled": true,
+    "lastLogin": "2026-06-30T08:30:00Z",
+    "createdAt": "2023-01-15T00:00:00Z"
+  },
+  {
+    "id": "idp-usr-alice",
+    "login": "alice.johnson@acme.com",
+    "profile": {
+      "firstName": "Alice",
+      "lastName": "Johnson",
+      "email": "Alice.Johnson@ACME.COM",
+      "department": "Engineering",
+      "title": "Senior Engineer",
+      "employeeId": "E1002",
+      "managerId": "idp-usr-grace"
+    },
+    "status": "ACTIVE",
+    "mfaEnrolled": true,
+    "lastLogin": "2026-06-30T08:30:00Z",
+    "createdAt": "2023-01-15T00:00:00Z"
+  },
+  {
+    "id": "idp-usr-ben",
+    "login": "ben.carter@acme.com",
+    "profile": {
+      "firstName": "Ben",
+      "lastName": "Carter",
+      "email": "ben.carter@acme.com",
+      "department": "Engineering",
+      "title": "Engineer",
+      "employeeId": "E1003",
+      "managerId": "idp-usr-grace"
+    },
+    "status": "ACTIVE",
+    "mfaEnrolled": true,
+    "lastLogin": "2026-06-30T08:30:00Z",
+    "createdAt": "2023-01-15T00:00:00Z"
+  },
+  {
+    "id": "idp-usr-chloe",
+    "login": "chloe.nguyen@acme.com",
+    "profile": {
+      "firstName": "Chloe",
+      "lastName": "Nguyen",
+      "email": "chloe.nguyen@acme.com",
+      "department": "Design",
+      "title": "Designer",
+      "employeeId": "E1004",
+      "managerId": "idp-usr-frank"
+    },
+    "status": "ACTIVE",
+    "mfaEnrolled": true,
+    "lastLogin": "2026-06-30T08:30:00Z",
+    "createdAt": "2023-01-15T00:00:00Z"
+  },
+  {
+    "id": "idp-usr-ivy",
+    "login": "ivy@contractor.io",
+    "profile": {
+      "firstName": "Ivy",
+      "lastName": "Martinez",
+      "email": "ivy@contractor.io",
+      "department": "Engineering",
+      "title": "Contractor",
+      "employeeId": null,
+      "managerId": "idp-usr-grace"
+    },
+    "status": "ACTIVE",
+    "mfaEnrolled": true,
+    "lastLogin": "2026-06-30T08:30:00Z",
+    "createdAt": "2023-01-15T00:00:00Z"
+  },
+  {
+    "id": "idp-usr-kevin",
+    "login": "kevin.park@acme.com",
+    "profile": {
+      "firstName": "Kevin",
+      "lastName": "Park",
+      "email": "kevin.park@acme.com",
+      "department": "Engineering",
+      "title": "Engineer",
+      "employeeId": "E1005",
+      "managerId": "idp-usr-grace"
+    },
+    "status": "DEPROVISIONED",
+    "mfaEnrolled": true,
+    "lastLogin": "2026-01-04T08:30:00Z",
+    "createdAt": "2023-01-15T00:00:00Z"
+  },
+  {
+    "id": "idp-usr-nora",
+    "login": "nora.reed@acme.com",
+    "profile": {
+      "firstName": "Nora",
+      "lastName": "Reed",
+      "email": "nora.reed@acme.com",
+      "department": "Sales",
+      "title": "AE",
+      "employeeId": "E1006",
+      "managerId": "idp-usr-frank"
+    },
+    "status": "SUSPENDED",
+    "mfaEnrolled": true,
+    "lastLogin": "2026-05-20T08:30:00Z",
+    "createdAt": "2023-01-15T00:00:00Z"
+  },
+  {
+    "id": "idp-usr-dana",
+    "login": "dana.lee@acme.com",
+    "profile": {
+      "firstName": "Dana",
+      "lastName": "Lee",
+      "email": "dana.lee@acme.com",
+      "department": "IT",
+      "title": "Sysadmin",
+      "employeeId": "E1007",
+      "managerId": "idp-usr-frank"
+    },
+    "status": "ACTIVE",
+    "mfaEnrolled": true,
+    "lastLogin": "2026-06-30T08:30:00Z",
+    "createdAt": "2023-01-15T00:00:00Z"
+  },
+  {
+    "id": "idp-usr-sam",
+    "login": "sam.ito@acme.com",
+    "profile": {
+      "firstName": "Sam",
+      "lastName": "Ito",
+      "email": "sam.ito@acme.com",
+      "department": "IT",
+      "title": "IT Support",
+      "employeeId": "E1008",
+      "managerId": "idp-usr-dana"
+    },
+    "status": "ACTIVE",
+    "mfaEnrolled": true,
+    "lastLogin": "2026-06-30T08:30:00Z",
+    "createdAt": "2023-01-15T00:00:00Z"
+  },
+  {
+    "id": "idp-usr-priya",
+    "login": "priya.shah@acme.com",
+    "profile": {
+      "firstName": "Priya",
+      "lastName": "Shah",
+      "email": "priya.shah@acme.com",
+      "department": "Legal",
+      "title": "Counsel",
+      "employeeId": "E1009",
+      "managerId": "idp-usr-frank"
+    },
+    "status": "ACTIVE",
+    "mfaEnrolled": true,
+    "lastLogin": "2026-06-30T08:30:00Z",
+    "createdAt": "2023-01-15T00:00:00Z"
+  },
+  {
+    "id": "svc-ci",
+    "login": "svc-ci@acme.com",
+    "profile": {
+      "firstName": "",
+      "lastName": "",
+      "email": "svc-ci@acme.com",
+      "department": "",
+      "title": "",
+      "employeeId": null,
+      "managerId": null
+    },
+    "status": "ACTIVE",
+    "mfaEnrolled": false,
+    "lastLogin": "2026-06-30T08:30:00Z",
+    "createdAt": "2023-01-15T00:00:00Z"
+  },
+  {
+    "id": "svc-backup",
+    "login": "svc-backup@acme.com",
+    "profile": {
+      "firstName": "",
+      "lastName": "",
+      "email": "svc-backup@acme.com",
+      "department": "",
+      "title": "",
+      "employeeId": null,
+      "managerId": null
+    },
+    "status": "ACTIVE",
+    "mfaEnrolled": false,
+    "lastLogin": "2026-06-30T08:30:00Z",
+    "createdAt": "2023-01-15T00:00:00Z"
+  },
+  {
+    "id": "idp-usr-reception",
+    "login": "reception@acme.com",
+    "profile": {
+      "firstName": "Reception",
+      "lastName": "Desk",
+      "email": "reception@acme.com",
+      "department": "Facilities",
+      "title": "Shared Mailbox",
+      "employeeId": null,
+      "managerId": null
+    },
+    "status": "ACTIVE",
+    "mfaEnrolled": true,
+    "lastLogin": "2026-06-30T08:30:00Z",
+    "createdAt": "2023-01-15T00:00:00Z"
+  },
+  {
+    "id": "idp-usr-jenkins",
+    "login": "jenkins-agent@acme.com",
+    "profile": {
+      "firstName": "",
+      "lastName": "",
+      "email": "jenkins-agent@acme.com",
+      "department": "",
+      "title": "",
+      "employeeId": null,
+      "managerId": null
+    },
+    "status": "ACTIVE",
+    "mfaEnrolled": false,
+    "lastLogin": "2026-06-30T08:30:00Z",
+    "createdAt": "2023-01-15T00:00:00Z"
+  },
+  {
+    "id": "idp-usr-f000",
+    "login": "aaron.adler@acme.com",
+    "profile": {
+      "firstName": "Aaron",
+      "lastName": "Adler",
+      "email": "aaron.adler@acme.com",
+      "department": "Engineering",
+      "title": "Staff",
+      "employeeId": "E2000",
+      "managerId": "idp-usr-frank"
+    },
+    "status": "ACTIVE",
+    "mfaEnrolled": true,
+    "lastLogin": "2026-06-15T08:30:00Z",
+    "createdAt": "2023-06-01T00:00:00Z"
+  },
+  {
+    "id": "idp-usr-f001",
+    "login": "bella.bloom@acme.com",
+    "profile": {
+      "firstName": "Bella",
+      "lastName": "Bloom",
+      "email": "bella.bloom@acme.com",
+      "department": "Sales",
+      "title": "Staff",
+      "employeeId": "E2001",
+      "managerId": "idp-usr-frank"
+    },
+    "status": "ACTIVE",
+    "mfaEnrolled": true,
+    "lastLogin": "2026-06-15T08:30:00Z",
+    "createdAt": "2023-06-01T00:00:00Z"
+  },
+  {
+    "id": "idp-usr-f002",
+    "login": "caleb.cruz@acme.com",
+    "profile": {
+      "firstName": "Caleb",
+      "lastName": "Cruz",
+      "email": "caleb.cruz@acme.com",
+      "department": "Support",
+      "title": "Staff",
+      "employeeId": "E2002",
+      "managerId": "idp-usr-frank"
+    },
+    "status": "ACTIVE",
+    "mfaEnrolled": true,
+    "lastLogin": "2026-06-15T08:30:00Z",
+    "createdAt": "2023-06-01T00:00:00Z"
+  },
+  {
+    "id": "idp-usr-f003",
+    "login": "diana.doyle@acme.com",
+    "profile": {
+      "firstName": "Diana",
+      "lastName": "Doyle",
+      "email": "diana.doyle@acme.com",
+      "department": "Marketing",
+      "title": "Staff",
+      "employeeId": "E2003",
+      "managerId": "idp-usr-frank"
+    },
+    "status": "ACTIVE",
+    "mfaEnrolled": true,
+    "lastLogin": "2026-06-15T08:30:00Z",
+    "createdAt": "2023-06-01T00:00:00Z"
+  },
+  {
+    "id": "idp-usr-f004",
+    "login": "ethan.estes@acme.com",
+    "profile": {
+      "firstName": "Ethan",
+      "lastName": "Estes",
+      "email": "ethan.estes@acme.com",
+      "department": "Finance",
+      "title": "Staff",
+      "employeeId": "E2004",
+      "managerId": "idp-usr-frank"
+    },
+    "status": "ACTIVE",
+    "mfaEnrolled": true,
+    "lastLogin": "2026-06-15T08:30:00Z",
+    "createdAt": "2023-06-01T00:00:00Z"
+  },
+  {
+    "id": "idp-usr-f005",
+    "login": "fiona.fox@acme.com",
+    "profile": {
+      "firstName": "Fiona",
+      "lastName": "Fox",
+      "email": "fiona.fox@acme.com",
+      "department": "Engineering",
+      "title": "Staff",
+      "employeeId": "E2005",
+      "managerId": "idp-usr-frank"
+    },
+    "status": "ACTIVE",
+    "mfaEnrolled": true,
+    "lastLogin": "2026-06-15T08:30:00Z",
+    "createdAt": "2023-06-01T00:00:00Z"
+  },
+  {
+    "id": "idp-usr-f006",
+    "login": "gavin.grant@acme.com",
+    "profile": {
+      "firstName": "Gavin",
+      "lastName": "Grant",
+      "email": "gavin.grant@acme.com",
+      "department": "Sales",
+      "title": "Staff",
+      "employeeId": "E2006",
+      "managerId": "idp-usr-frank"
+    },
+    "status": "ACTIVE",
+    "mfaEnrolled": true,
+    "lastLogin": "2026-06-15T08:30:00Z",
+    "createdAt": "2023-06-01T00:00:00Z"
+  },
+  {
+    "id": "idp-usr-f007",
+    "login": "hana.hale@acme.com",
+    "profile": {
+      "firstName": "Hana",
+      "lastName": "Hale",
+      "email": "hana.hale@acme.com",
+      "department": "Support",
+      "title": "Staff",
+      "employeeId": "E2007",
+      "managerId": "idp-usr-frank"
+    },
+    "status": "ACTIVE",
+    "mfaEnrolled": true,
+    "lastLogin": "2026-06-15T08:30:00Z",
+    "createdAt": "2023-06-01T00:00:00Z"
+  },
+  {
+    "id": "idp-usr-f008",
+    "login": "isaac.ingram@acme.com",
+    "profile": {
+      "firstName": "Isaac",
+      "lastName": "Ingram",
+      "email": "isaac.ingram@acme.com",
+      "department": "Marketing",
+      "title": "Staff",
+      "employeeId": "E2008",
+      "managerId": "idp-usr-frank"
+    },
+    "status": "ACTIVE",
+    "mfaEnrolled": true,
+    "lastLogin": "2026-06-15T08:30:00Z",
+    "createdAt": "2023-06-01T00:00:00Z"
+  },
+  {
+    "id": "idp-usr-f009",
+    "login": "julia.jules@acme.com",
+    "profile": {
+      "firstName": "Julia",
+      "lastName": "Jules",
+      "email": "julia.jules@acme.com",
+      "department": "Finance",
+      "title": "Staff",
+      "employeeId": "E2009",
+      "managerId": "idp-usr-frank"
+    },
+    "status": "ACTIVE",
+    "mfaEnrolled": true,
+    "lastLogin": "2026-06-15T08:30:00Z",
+    "createdAt": "2023-06-01T00:00:00Z"
+  },
+  {
+    "id": "idp-usr-f010",
+    "login": "kyle.kane@acme.com",
+    "profile": {
+      "firstName": "Kyle",
+      "lastName": "Kane",
+      "email": "kyle.kane@acme.com",
+      "department": "Engineering",
+      "title": "Staff",
+      "employeeId": "E2010",
+      "managerId": "idp-usr-frank"
+    },
+    "status": "ACTIVE",
+    "mfaEnrolled": true,
+    "lastLogin": "2026-06-15T08:30:00Z",
+    "createdAt": "2023-06-01T00:00:00Z"
+  },
+  {
+    "id": "idp-usr-f011",
+    "login": "lena.lowry@acme.com",
+    "profile": {
+      "firstName": "Lena",
+      "lastName": "Lowry",
+      "email": "lena.lowry@acme.com",
+      "department": "Sales",
+      "title": "Staff",
+      "employeeId": "E2011",
+      "managerId": "idp-usr-frank"
+    },
+    "status": "ACTIVE",
+    "mfaEnrolled": true,
+    "lastLogin": "2026-06-15T08:30:00Z",
+    "createdAt": "2023-06-01T00:00:00Z"
+  },
+  {
+    "id": "idp-usr-f012",
+    "login": "mason.marsh@acme.com",
+    "profile": {
+      "firstName": "Mason",
+      "lastName": "Marsh",
+      "email": "mason.marsh@acme.com",
+      "department": "Support",
+      "title": "Staff",
+      "employeeId": "E2012",
+      "managerId": "idp-usr-frank"
+    },
+    "status": "ACTIVE",
+    "mfaEnrolled": true,
+    "lastLogin": "2026-06-15T08:30:00Z",
+    "createdAt": "2023-06-01T00:00:00Z"
+  },
+  {
+    "id": "idp-usr-f013",
+    "login": "nadia.noll@acme.com",
+    "profile": {
+      "firstName": "Nadia",
+      "lastName": "Noll",
+      "email": "nadia.noll@acme.com",
+      "department": "Marketing",
+      "title": "Staff",
+      "employeeId": "E2013",
+      "managerId": "idp-usr-frank"
+    },
+    "status": "ACTIVE",
+    "mfaEnrolled": true,
+    "lastLogin": "2026-06-15T08:30:00Z",
+    "createdAt": "2023-06-01T00:00:00Z"
+  },
+  {
+    "id": "idp-usr-f014",
+    "login": "owen.ortiz@acme.com",
+    "profile": {
+      "firstName": "Owen",
+      "lastName": "Ortiz",
+      "email": "owen.ortiz@acme.com",
+      "department": "Finance",
+      "title": "Staff",
+      "employeeId": "E2014",
+      "managerId": "idp-usr-frank"
+    },
+    "status": "ACTIVE",
+    "mfaEnrolled": true,
+    "lastLogin": "2026-06-15T08:30:00Z",
+    "createdAt": "2023-06-01T00:00:00Z"
+  },
+  {
+    "id": "idp-usr-f015",
+    "login": "paula.pace@acme.com",
+    "profile": {
+      "firstName": "Paula",
+      "lastName": "Pace",
+      "email": "paula.pace@acme.com",
+      "department": "Engineering",
+      "title": "Staff",
+      "employeeId": "E2015",
+      "managerId": "idp-usr-frank"
+    },
+    "status": "ACTIVE",
+    "mfaEnrolled": true,
+    "lastLogin": "2026-06-15T08:30:00Z",
+    "createdAt": "2023-06-01T00:00:00Z"
+  },
+  {
+    "id": "idp-usr-f016",
+    "login": "quinn.quirk@acme.com",
+    "profile": {
+      "firstName": "Quinn",
+      "lastName": "Quirk",
+      "email": "quinn.quirk@acme.com",
+      "department": "Sales",
+      "title": "Staff",
+      "employeeId": "E2016",
+      "managerId": "idp-usr-frank"
+    },
+    "status": "ACTIVE",
+    "mfaEnrolled": true,
+    "lastLogin": "2026-06-15T08:30:00Z",
+    "createdAt": "2023-06-01T00:00:00Z"
+  },
+  {
+    "id": "idp-usr-f017",
+    "login": "rosa.reyes@acme.com",
+    "profile": {
+      "firstName": "Rosa",
+      "lastName": "Reyes",
+      "email": "rosa.reyes@acme.com",
+      "department": "Support",
+      "title": "Staff",
+      "employeeId": "E2017",
+      "managerId": "idp-usr-frank"
+    },
+    "status": "ACTIVE",
+    "mfaEnrolled": true,
+    "lastLogin": "2026-06-15T08:30:00Z",
+    "createdAt": "2023-06-01T00:00:00Z"
+  },
+  {
+    "id": "idp-usr-f018",
+    "login": "silas.salt@acme.com",
+    "profile": {
+      "firstName": "Silas",
+      "lastName": "Salt",
+      "email": "silas.salt@acme.com",
+      "department": "Marketing",
+      "title": "Staff",
+      "employeeId": "E2018",
+      "managerId": "idp-usr-frank"
+    },
+    "status": "ACTIVE",
+    "mfaEnrolled": true,
+    "lastLogin": "2026-06-15T08:30:00Z",
+    "createdAt": "2023-06-01T00:00:00Z"
+  },
+  {
+    "id": "idp-usr-f019",
+    "login": "tara.tran@acme.com",
+    "profile": {
+      "firstName": "Tara",
+      "lastName": "Tran",
+      "email": "tara.tran@acme.com",
+      "department": "Finance",
+      "title": "Staff",
+      "employeeId": "E2019",
+      "managerId": "idp-usr-frank"
+    },
+    "status": "ACTIVE",
+    "mfaEnrolled": true,
+    "lastLogin": "2026-06-15T08:30:00Z",
+    "createdAt": "2023-06-01T00:00:00Z"
+  },
+  {
+    "id": "idp-usr-f020",
+    "login": "umar.ulric@acme.com",
+    "profile": {
+      "firstName": "Umar",
+      "lastName": "Ulric",
+      "email": "umar.ulric@acme.com",
+      "department": "Engineering",
+      "title": "Staff",
+      "employeeId": "E2020",
+      "managerId": "idp-usr-frank"
+    },
+    "status": "ACTIVE",
+    "mfaEnrolled": true,
+    "lastLogin": "2026-06-15T08:30:00Z",
+    "createdAt": "2023-06-01T00:00:00Z"
+  },
+  {
+    "id": "idp-usr-f021",
+    "login": "vera.voss@acme.com",
+    "profile": {
+      "firstName": "Vera",
+      "lastName": "Voss",
+      "email": "vera.voss@acme.com",
+      "department": "Sales",
+      "title": "Staff",
+      "employeeId": "E2021",
+      "managerId": "idp-usr-frank"
+    },
+    "status": "ACTIVE",
+    "mfaEnrolled": true,
+    "lastLogin": "2026-06-15T08:30:00Z",
+    "createdAt": "2023-06-01T00:00:00Z"
+  },
+  {
+    "id": "idp-usr-f022",
+    "login": "wyatt.ward@acme.com",
+    "profile": {
+      "firstName": "Wyatt",
+      "lastName": "Ward",
+      "email": "wyatt.ward@acme.com",
+      "department": "Support",
+      "title": "Staff",
+      "employeeId": "E2022",
+      "managerId": "idp-usr-frank"
+    },
+    "status": "ACTIVE",
+    "mfaEnrolled": true,
+    "lastLogin": "2026-06-15T08:30:00Z",
+    "createdAt": "2023-06-01T00:00:00Z"
+  },
+  {
+    "id": "idp-usr-f023",
+    "login": "xena.xu@acme.com",
+    "profile": {
+      "firstName": "Xena",
+      "lastName": "Xu",
+      "email": "xena.xu@acme.com",
+      "department": "Marketing",
+      "title": "Staff",
+      "employeeId": "E2023",
+      "managerId": "idp-usr-frank"
+    },
+    "status": "ACTIVE",
+    "mfaEnrolled": true,
+    "lastLogin": "2026-06-15T08:30:00Z",
+    "createdAt": "2023-06-01T00:00:00Z"
+  },
+  {
+    "id": "idp-usr-f024",
+    "login": "yusuf.york@acme.com",
+    "profile": {
+      "firstName": "Yusuf",
+      "lastName": "York",
+      "email": "yusuf.york@acme.com",
+      "department": "Finance",
+      "title": "Staff",
+      "employeeId": "E2024",
+      "managerId": "idp-usr-frank"
+    },
+    "status": "ACTIVE",
+    "mfaEnrolled": true,
+    "lastLogin": "2026-06-15T08:30:00Z",
+    "createdAt": "2023-06-01T00:00:00Z"
+  },
+  {
+    "id": "idp-usr-f025",
+    "login": "zoe.zane@acme.com",
+    "profile": {
+      "firstName": "Zoe",
+      "lastName": "Zane",
+      "email": "zoe.zane@acme.com",
+      "department": "Engineering",
+      "title": "Staff",
+      "employeeId": "E2025",
+      "managerId": "idp-usr-frank"
+    },
+    "status": "ACTIVE",
+    "mfaEnrolled": true,
+    "lastLogin": "2026-06-15T08:30:00Z",
+    "createdAt": "2023-06-01T00:00:00Z"
+  },
+  {
+    "id": "idp-usr-f026",
+    "login": "adam.ash@acme.com",
+    "profile": {
+      "firstName": "Adam",
+      "lastName": "Ash",
+      "email": "adam.ash@acme.com",
+      "department": "Sales",
+      "title": "Staff",
+      "employeeId": "E2026",
+      "managerId": "idp-usr-frank"
+    },
+    "status": "ACTIVE",
+    "mfaEnrolled": true,
+    "lastLogin": "2026-06-15T08:30:00Z",
+    "createdAt": "2023-06-01T00:00:00Z"
+  },
+  {
+    "id": "idp-usr-f027",
+    "login": "brit.byrd@acme.com",
+    "profile": {
+      "firstName": "Brit",
+      "lastName": "Byrd",
+      "email": "brit.byrd@acme.com",
+      "department": "Support",
+      "title": "Staff",
+      "employeeId": "E2027",
+      "managerId": "idp-usr-frank"
+    },
+    "status": "ACTIVE",
+    "mfaEnrolled": true,
+    "lastLogin": "2026-06-15T08:30:00Z",
+    "createdAt": "2023-06-01T00:00:00Z"
+  },
+  {
+    "id": "idp-usr-f028",
+    "login": "cody.cole@acme.com",
+    "profile": {
+      "firstName": "Cody",
+      "lastName": "Cole",
+      "email": "cody.cole@acme.com",
+      "department": "Marketing",
+      "title": "Staff",
+      "employeeId": "E2028",
+      "managerId": "idp-usr-frank"
+    },
+    "status": "ACTIVE",
+    "mfaEnrolled": true,
+    "lastLogin": "2026-06-15T08:30:00Z",
+    "createdAt": "2023-06-01T00:00:00Z"
+  },
+  {
+    "id": "idp-usr-f029",
+    "login": "dora.dean@acme.com",
+    "profile": {
+      "firstName": "Dora",
+      "lastName": "Dean",
+      "email": "dora.dean@acme.com",
+      "department": "Finance",
+      "title": "Staff",
+      "employeeId": "E2029",
+      "managerId": "idp-usr-frank"
+    },
+    "status": "ACTIVE",
+    "mfaEnrolled": true,
+    "lastLogin": "2026-06-15T08:30:00Z",
+    "createdAt": "2023-06-01T00:00:00Z"
+  },
+  {
+    "id": "idp-usr-f030",
+    "login": "eli.ericz@acme.com",
+    "profile": {
+      "firstName": "Eli",
+      "lastName": "Ericz",
+      "email": "eli.ericz@acme.com",
+      "department": "Engineering",
+      "title": "Staff",
+      "employeeId": "E2030",
+      "managerId": "idp-usr-frank"
+    },
+    "status": "ACTIVE",
+    "mfaEnrolled": true,
+    "lastLogin": "2026-06-15T08:30:00Z",
+    "createdAt": "2023-06-01T00:00:00Z"
+  },
+  {
+    "id": "idp-usr-f031",
+    "login": "faye.frost@acme.com",
+    "profile": {
+      "firstName": "Faye",
+      "lastName": "Frost",
+      "email": "faye.frost@acme.com",
+      "department": "Sales",
+      "title": "Staff",
+      "employeeId": "E2031",
+      "managerId": "idp-usr-frank"
+    },
+    "status": "ACTIVE",
+    "mfaEnrolled": true,
+    "lastLogin": "2026-06-15T08:30:00Z",
+    "createdAt": "2023-06-01T00:00:00Z"
+  },
+  {
+    "id": "idp-usr-f032",
+    "login": "gil.gore@acme.com",
+    "profile": {
+      "firstName": "Gil",
+      "lastName": "Gore",
+      "email": "gil.gore@acme.com",
+      "department": "Support",
+      "title": "Staff",
+      "employeeId": "E2032",
+      "managerId": "idp-usr-frank"
+    },
+    "status": "ACTIVE",
+    "mfaEnrolled": true,
+    "lastLogin": "2026-06-15T08:30:00Z",
+    "createdAt": "2023-06-01T00:00:00Z"
+  },
+  {
+    "id": "idp-usr-f033",
+    "login": "holly.hunt@acme.com",
+    "profile": {
+      "firstName": "Holly",
+      "lastName": "Hunt",
+      "email": "holly.hunt@acme.com",
+      "department": "Marketing",
+      "title": "Staff",
+      "employeeId": "E2033",
+      "managerId": "idp-usr-frank"
+    },
+    "status": "ACTIVE",
+    "mfaEnrolled": true,
+    "lastLogin": "2026-06-15T08:30:00Z",
+    "createdAt": "2023-06-01T00:00:00Z"
+  }
+]
