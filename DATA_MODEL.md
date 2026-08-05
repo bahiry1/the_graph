@@ -27,8 +27,7 @@ which one won.
 
 **Fields kept**: name, primary email (lowercased/trimmed), department, title,
 `employeeId`, `status`, `mfaEnrolled`, `lastLogin`, resolved manager, and a derived
-`kind` (`human` / `non_human` — non_human when both name fields are blank, or when
-title is "Shared Mailbox"; this is inferred from the data rather than hardcoded to
+`kind` (`human` / `non_human` this is inferred from the data rather than hardcoded to
 specific ids). Left out: `createdAt` (used only to pick the canonical row)
 
 ### Device
