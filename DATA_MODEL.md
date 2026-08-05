@@ -7,8 +7,7 @@
 **Grain**: one real-world identity — a human employee/contractor, or a non-human
 directory identity (service account, shared mailbox) — after collapsing duplicate
 AcmeDirectory logins for the same identity. Source: `acme_directory/users.json` only;
-Fleet/EDR never mint new people, they only reference existing ones (see "External
-references" below).
+Fleet/EDR never mint new people, they only reference existing ones.
 
 **Identity key**: `employeeId` when present. Two raw rows share `employeeId E1001`
 (`idp-usr-grace` and `idp-usr-grace-admin` — a base account and a `+admin` alias for
